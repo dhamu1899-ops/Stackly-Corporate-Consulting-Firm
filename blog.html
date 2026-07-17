@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog - Stackly</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="pageLoader">
+  <img src="logo-mark.svg" class="loader-logo" alt="Stackly">
+  <span class="loader-brandname">Stackly</span>
+  <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+</div>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <a href="index.html" class="logo-block">
+      <div class="logo-icon"><img src="logo-mark.svg" alt="Stackly logo"></div>
+      <div class="logo-text"><h1>STACKLY<span>.</span></h1><p>Corporate Consulting Firm</p></div>
+    </a>
+    <div class="topbar-info">
+      <div class="info-item"><i class="fa-solid fa-location-dot"></i><div><strong>18, Omalur Main Road</strong><span>Salem, Tamil Nadu 636007</span></div></div>
+      <div class="info-item"><i class="fa-solid fa-phone"></i><div><strong>1800 123 4567</strong><span>Toll Free</span></div></div>
+      <button class="btn btn-primary" id="quickContactBtn" type="button">Request Call Back</button>
+    </div>
+  </div>
+</div>
+
+<nav class="navbar" id="navbar">
+  <div class="container navbar-inner">
+    <a href="index.html" class="mobile-logo"><img src="logo-mark.svg" alt="Stackly logo" class="mobile-logo-icon">STACKLY<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu"><i class="fa-solid fa-bars menu-icon-open"></i><i class="fa-solid fa-xmark menu-icon-close"></i></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" data-page="index">Home</a></li>
+      <li><a href="about.html" data-page="about">About</a></li>
+      <li><a href="services.html" data-page="services">Services</a></li>
+      <li><a href="team.html" data-page="team">Team</a></li>
+      <li><a href="blog.html" data-page="blog">Blog</a></li>
+      <li><a href="contact.html" data-page="contact">Contact</a></li>
+      <li class="nav-login-item"><a href="login.html" data-page="login"><i class="fa-solid fa-user"></i> Login</a></li>
+    </ul>
+    <a href="login.html" class="btn btn-login"><i class="fa-solid fa-user"></i> Login</a>
+  </div>
+</nav>
+
+<section class="page-banner" style="background-image:url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1400&auto=format&fit=crop')">
+  <div class="container page-banner-content reveal">
+    <h1>Our Blog</h1>
+    <div class="breadcrumb"><a href="index.html">Home</a><i class="fa-solid fa-chevron-right"></i>Blog</div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container blog-layout">
+    <div class="blog-main">
+      <div class="blog-toolbar">
+        <h3 class="section-title reveal" style="margin:0;">Latest Articles</h3>
+        <div class="blog-search">
+          <input type="text" id="blogSearch" placeholder="Search articles...">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+      </div>
+
+      <div class="blog-post-grid reveal-stagger" id="blogGrid">
+        <div class="blog-post-card" data-title="The Future of Market Analysis in a Data-Driven World" data-category="market">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=500&auto=format&fit=crop" alt="Blog">
+          <span class="blog-meta">26 July 2024 &nbsp;&nbsp; Market Research</span>
+          <h5>The Future of Market Analysis in a Data-Driven World</h5>
+          <a href="#" class="read-more">Read More</a>
+        </div>
+        <div class="blog-post-card" data-title="5 Business Development Strategies That Actually Work" data-category="business">
+          <img src="https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?q=80&w=500&auto=format&fit=crop" alt="Blog">
+          <span class="blog-meta">13 July 2024 &nbsp;&nbsp; Business Development</span>
+          <h5>5 Business Development Strategies That Actually Work</h5>
+          <a href="#" class="read-more">Read More</a>
+        </div>
+        <div class="blog-post-card" data-title="Understanding Risk in Modern Investment Portfolios" data-category="finance">
+          <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=500&auto=format&fit=crop" alt="Blog">
+          <span class="blog-meta">02 July 2024 &nbsp;&nbsp; Finance &amp; Investment</span>
+          <h5>Understanding Risk in Modern Investment Portfolios</h5>
+          <a href="#" class="read-more">Read More</a>
+        </div>
+        <div class="blog-post-card" data-title="Why General Consultancy Still Matters for Growing Firms" data-category="consulting">
+          <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?q=80&w=500&auto=format&fit=crop" alt="Blog">
+          <span class="blog-meta">25 June 2024 &nbsp;&nbsp; Consultancy</span>
+          <h5>Why General Consultancy Still Matters for Growing Firms</h5>
+          <a href="#" class="read-more">Read More</a>
+        </div>
+        <div class="blog-post-card" data-title="Financial Planning Tips for Small Business Owners" data-category="finance">
+          <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=500&auto=format&fit=crop" alt="Blog">
+          <span class="blog-meta">14 June 2024 &nbsp;&nbsp; Finance &amp; Investment</span>
+          <h5>Financial Planning Tips for Small Business Owners</h5>
+          <a href="#" class="read-more">Read More</a>
+        </div>
+        <div class="blog-post-card" data-title="How to Build a Winning Business Development Pipeline" data-category="business">
+          <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?q=80&w=500&auto=format&fit=crop" alt="Blog">
+          <span class="blog-meta">03 June 2024 &nbsp;&nbsp; Business Development</span>
+          <h5>How to Build a Winning Business Development Pipeline</h5>
+          <a href="#" class="read-more">Read More</a>
+        </div>
+        <div class="no-results" id="blogNoResults">No articles match your search.</div>
+      </div>
+
+      <div class="blog-pager">
+        <button id="blogPrev"><i class="fa-solid fa-chevron-left"></i></button>
+        <span id="blogPageInfo">Page 1 of 1</span>
+        <button id="blogNext"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+    </div>
+
+    <aside class="blog-sidebar">
+      <div class="sidebar-widget">
+        <h5>Categories</h5>
+        <a href="#" class="category-link active" data-category="all">All Articles <span>6</span></a>
+        <a href="#" class="category-link" data-category="business">Business Development <span>2</span></a>
+        <a href="#" class="category-link" data-category="finance">Finance &amp; Investment <span>2</span></a>
+        <a href="#" class="category-link" data-category="market">Market Research <span>1</span></a>
+        <a href="#" class="category-link" data-category="consulting">Consultancy <span>1</span></a>
+      </div>
+      <div class="sidebar-widget">
+        <h5>Recent Posts</h5>
+        <div class="recent-post">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=100&auto=format&fit=crop" alt="Post">
+          <div><h6>The Future of Market Analysis</h6><span>26 July 2024</span></div>
+        </div>
+        <div class="recent-post">
+          <img src="https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?q=80&w=100&auto=format&fit=crop" alt="Post">
+          <div><h6>5 Business Development Strategies</h6><span>13 July 2024</span></div>
+        </div>
+        <div class="recent-post">
+          <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=100&auto=format&fit=crop" alt="Post">
+          <div><h6>Understanding Risk in Portfolios</h6><span>02 July 2024</span></div>
+        </div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <a href="index.html" class="logo-block">
+        <div class="logo-icon"><img src="logo-mark.svg" alt="Stackly logo"></div>
+        <div class="logo-text"><h1>STACKLY<span>.</span></h1><p>Corporate Consulting Firm</p></div>
+      </a>
+      <p class="footer-desc">Stackly helps organizations across Salem and beyond navigate complex financial and strategic decisions with clarity, structure, and measurable results.</p>
+      <a href="about.html" class="read-more">Read More</a>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="team.html">Our Team</a></li>
+        <li><a href="contact.html">Request call back</a></li>
+        <li><a href="contact.html">Contact us</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html">Online Consultancy</a></li>
+        <li><a href="services.html">Investment Planning</a></li>
+        <li><a href="services.html">Financial Analysis</a></li>
+        <li><a href="services.html">General Consultancy</a></li>
+        <li><a href="services.html">Business Development</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Subscribe Newsletter</h4>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" id="newsletterEmail" placeholder="Your email address" required>
+        <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+      </form>
+      <p class="form-msg" id="newsletterMsg"></p>
+      <div class="footer-social">
+        <a href="404.html"><svg class="icon-x" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        <a href="404.html"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="404.html"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="404.html"><i class="fa-brands fa-google"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <span>Copyright &copy; Stackly 2026. All rights reserved.</span>
+      <span>Designed by Stackly</span>
+    </div>
+  </div>
+  <button class="scroll-top" id="scrollTop"><i class="fa-solid fa-angle-up"></i></button>
+</footer>
+
+<div class="modal-overlay" id="quickContactModal">
+  <div class="modal-box">
+    <button class="modal-close" id="quickContactClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <h1 style="font-size:20px;margin-bottom:6px;">Request a Call Back</h1>
+    <p class="auth-sub" style="margin-bottom:22px;">Share your details and a Stackly consultant will call you within one business day.</p>
+    <form class="modal-form" id="quickContactForm" novalidate>
+      <label>Full Name<input type="text" name="name" placeholder="Your name" required></label>
+      <label>Phone Number<input type="tel" name="phone" placeholder="Your phone number" required></label>
+      <label>Email Address<input type="email" name="email" placeholder="you@example.com" required></label>
+      <button type="submit" class="btn btn-primary full">Request Call Back</button>
+      <p class="form-msg" id="quickContactMsg"></p>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

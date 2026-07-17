@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us - Stackly</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="pageLoader">
+  <img src="logo-mark.svg" class="loader-logo" alt="Stackly">
+  <span class="loader-brandname">Stackly</span>
+  <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+</div>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <a href="index.html" class="logo-block">
+      <div class="logo-icon"><img src="logo-mark.svg" alt="Stackly logo"></div>
+      <div class="logo-text"><h1>STACKLY<span>.</span></h1><p>Corporate Consulting Firm</p></div>
+    </a>
+    <div class="topbar-info">
+      <div class="info-item"><i class="fa-solid fa-location-dot"></i><div><strong>18, Omalur Main Road</strong><span>Salem, Tamil Nadu 636007</span></div></div>
+      <div class="info-item"><i class="fa-solid fa-phone"></i><div><strong>1800 123 4567</strong><span>Toll Free</span></div></div>
+      <button class="btn btn-primary" id="quickContactBtn" type="button">Request Call Back</button>
+    </div>
+  </div>
+</div>
+
+<nav class="navbar" id="navbar">
+  <div class="container navbar-inner">
+    <a href="index.html" class="mobile-logo"><img src="logo-mark.svg" alt="Stackly logo" class="mobile-logo-icon">STACKLY<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu"><i class="fa-solid fa-bars menu-icon-open"></i><i class="fa-solid fa-xmark menu-icon-close"></i></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" data-page="index">Home</a></li>
+      <li><a href="about.html" data-page="about">About</a></li>
+      <li><a href="services.html" data-page="services">Services</a></li>
+      <li><a href="team.html" data-page="team">Team</a></li>
+      <li><a href="blog.html" data-page="blog">Blog</a></li>
+      <li><a href="contact.html" data-page="contact">Contact</a></li>
+      <li class="nav-login-item"><a href="login.html" data-page="login"><i class="fa-solid fa-user"></i> Login</a></li>
+    </ul>
+    <a href="login.html" class="btn btn-login"><i class="fa-solid fa-user"></i> Login</a>
+  </div>
+</nav>
+
+<section class="page-banner" style="background-image:url('https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1400&auto=format&fit=crop')">
+  <div class="container page-banner-content reveal">
+    <h1>About Us</h1>
+    <div class="breadcrumb"><a href="index.html">Home</a><i class="fa-solid fa-chevron-right"></i>About Us</div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container split">
+    <div class="split-grid" style="grid-template-columns:1fr;">
+      <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=800&auto=format&fit=crop" alt="Our office" style="border-radius:6px;height:420px;object-fit:cover;">
+    </div>
+    <div class="split-text reveal">
+      <h3 class="section-title reveal">Our Story</h3>
+      <h4 class="accent-text">Building trusted partnerships since day one</h4>
+      <p>Stackly was founded in Salem with a simple belief: every organization deserves clear, honest guidance when navigating complex financial and strategic decisions. What started as a small advisory practice has grown into a full-service corporate consulting firm trusted by clients across dozens of industries.</p>
+      <p>Today, our team of analysts, strategists, and financial experts works side by side with leaders to solve their most pressing challenges — from market entry to investment planning to organizational change.</p>
+      <a href="contact.html" class="btn btn-primary">Get In Touch</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--light-gray);">
+  <div class="container">
+    <h3 class="section-title reveal" style="text-align:center;">What Drives Us</h3>
+    <p class="section-desc" style="margin:0 auto 40px;text-align:center;">The principles that shape every engagement we take on.</p>
+    <div class="pillar-grid reveal-stagger">
+      <div class="pillar-card">
+        <div class="pillar-icon"><i class="fa-solid fa-bullseye"></i></div>
+        <h4>Our Mission</h4>
+        <p>To empower businesses with the insight, strategy, and financial clarity needed to grow with confidence.</p>
+      </div>
+      <div class="pillar-card">
+        <div class="pillar-icon"><i class="fa-solid fa-eye"></i></div>
+        <h4>Our Vision</h4>
+        <p>To be the most trusted consulting partner for organizations navigating change, at any scale.</p>
+      </div>
+      <div class="pillar-card">
+        <div class="pillar-icon"><i class="fa-solid fa-handshake"></i></div>
+        <h4>Our Values</h4>
+        <p>Integrity, transparency, and a relentless focus on measurable results guide every recommendation we make.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h3 class="section-title reveal" style="text-align:center;margin-bottom:50px;">Stackly By The Numbers</h3>
+    <div class="stats-list" style="flex-direction:row;justify-content:space-between;flex-wrap:wrap;gap:30px;">
+      <div class="stat-item" style="flex-direction:column;text-align:center;">
+        <i class="fa-solid fa-award"></i>
+        <div class="stat-num" data-count="14">0</div>
+        <strong>Winning Awards</strong>
+      </div>
+      <div class="stat-item" style="flex-direction:column;text-align:center;">
+        <i class="fa-solid fa-clipboard-list"></i>
+        <div class="stat-num" data-count="1200" data-suffix="+">0</div>
+        <strong>Successful Projects</strong>
+      </div>
+      <div class="stat-item" style="flex-direction:column;text-align:center;">
+        <i class="fa-solid fa-user-group"></i>
+        <div class="stat-num" data-count="100" data-suffix="%">0</div>
+        <strong>Satisfied Customers</strong>
+      </div>
+      <div class="stat-item" style="flex-direction:column;text-align:center;">
+        <i class="fa-solid fa-globe"></i>
+        <div class="stat-num" data-count="18">0</div>
+        <strong>Countries Served</strong>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-banner reveal">
+  <div class="container">
+    <h3>Ready to work with a team that delivers?</h3>
+    <p>Let's talk about where your business is headed and how we can help you get there.</p>
+    <a href="contact.html" class="btn btn-primary">Request Call Back</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <a href="index.html" class="logo-block">
+        <div class="logo-icon"><img src="logo-mark.svg" alt="Stackly logo"></div>
+        <div class="logo-text"><h1>STACKLY<span>.</span></h1><p>Corporate Consulting Firm</p></div>
+      </a>
+      <p class="footer-desc">Stackly helps organizations across Salem and beyond navigate complex financial and strategic decisions with clarity, structure, and measurable results.</p>
+      <a href="about.html" class="read-more">Read More</a>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="team.html">Our Team</a></li>
+        <li><a href="contact.html">Request call back</a></li>
+        <li><a href="contact.html">Contact us</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html">Online Consultancy</a></li>
+        <li><a href="services.html">Investment Planning</a></li>
+        <li><a href="services.html">Financial Analysis</a></li>
+        <li><a href="services.html">General Consultancy</a></li>
+        <li><a href="services.html">Business Development</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Subscribe Newsletter</h4>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" id="newsletterEmail" placeholder="Your email address" required>
+        <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+      </form>
+      <p class="form-msg" id="newsletterMsg"></p>
+      <div class="footer-social">
+        <a href="404.html"><svg class="icon-x" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        <a href="404.html"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="404.html"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="404.html"><i class="fa-brands fa-google"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <span>Copyright &copy; Stackly 2026. All rights reserved.</span>
+      <span>Designed by Stackly</span>
+    </div>
+  </div>
+  <button class="scroll-top" id="scrollTop"><i class="fa-solid fa-angle-up"></i></button>
+</footer>
+
+<div class="modal-overlay" id="quickContactModal">
+  <div class="modal-box">
+    <button class="modal-close" id="quickContactClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <h1 style="font-size:20px;margin-bottom:6px;">Request a Call Back</h1>
+    <p class="auth-sub" style="margin-bottom:22px;">Share your details and a Stackly consultant will call you within one business day.</p>
+    <form class="modal-form" id="quickContactForm" novalidate>
+      <label>Full Name<input type="text" name="name" placeholder="Your name" required></label>
+      <label>Phone Number<input type="tel" name="phone" placeholder="Your phone number" required></label>
+      <label>Email Address<input type="email" name="email" placeholder="you@example.com" required></label>
+      <button type="submit" class="btn btn-primary full">Request Call Back</button>
+      <p class="form-msg" id="quickContactMsg"></p>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

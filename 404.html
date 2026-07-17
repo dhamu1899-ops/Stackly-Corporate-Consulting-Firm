@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Page Not Found - Stackly</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="pageLoader">
+  <img src="logo-mark.svg" class="loader-logo" alt="Stackly">
+  <span class="loader-brandname">Stackly</span>
+  <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+</div>
+
+<div class="error-page">
+  <a href="index.html" class="logo-block" style="justify-content:center;">
+    <div class="logo-icon"><img src="logo-mark.svg" alt="Stackly logo"></div>
+    <div class="logo-text"><h1>STACKLY<span>.</span></h1><p>Corporate Consulting Firm</p></div>
+  </a>
+
+  <div class="error-code">404</div>
+  <div class="error-illustration"><i class="fa-solid fa-link-slash"></i></div>
+  <h2>This page took a wrong turn</h2>
+  <p>The page you're looking for doesn't exist, may have moved, or this link isn't connected yet. Let's get you back on track.</p>
+
+  <div class="error-actions">
+    <button class="btn btn-outline" id="goBackBtn"><i class="fa-solid fa-arrow-left"></i> Go Back</button>
+    <a href="index.html" class="btn btn-primary"><i class="fa-solid fa-house"></i> Back to Home</a>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Client Dashboard - Stackly</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-role="client">
+
+<div id="pageLoader">
+  <img src="logo-mark.svg" class="loader-logo" alt="Stackly">
+  <span class="loader-brandname">Stackly</span>
+  <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+</div>
+
+<div class="admin-wrapper">
+  <!-- Sidebar -->
+  <aside class="admin-sidebar">
+    <div class="sidebar-header">
+      <a href="index.html" class="logo-block">
+        <div class="logo-icon on-dark"><img src="logo-mark.svg" alt="Stackly logo"></div>
+        <div class="logo-text"><h1>STACKLY<span>.</span></h1><p>Client Portal</p></div>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu"><i class="fa-solid fa-bars menu-icon-open"></i><i class="fa-solid fa-xmark menu-icon-close"></i></button>
+    </div>
+    <div class="admin-nav-wrap" id="navLinks">
+      <nav class="admin-nav">
+        <a href="#" data-panel="c-overview" data-title="Overview" class="active"><i class="fa-solid fa-grip"></i> Overview</a>
+        <a href="#" data-panel="c-projects" data-title="My Projects"><i class="fa-solid fa-diagram-project"></i> My Projects</a>
+        <a href="#" data-panel="c-invoices" data-title="Invoices"><i class="fa-solid fa-file-invoice-dollar"></i> Invoices</a>
+        <a href="#" data-panel="c-documents" data-title="Documents"><i class="fa-solid fa-folder-open"></i> Documents</a>
+        <a href="#" data-panel="c-support" data-title="Support"><i class="fa-solid fa-headset"></i> Support</a>
+        <a href="#" data-panel="c-settings" data-title="Settings"><i class="fa-solid fa-gear"></i> Settings</a>
+      </nav>
+      <button class="logout-btn"><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
+    </div>
+  </aside>
+
+  <!-- Main -->
+  <main class="admin-main">
+    <div class="admin-topbar">
+      <h2 id="dashPageTitle">Overview</h2>
+      <div class="admin-user">
+        <div class="user-meta">
+          <strong class="user-name-slot">Client User</strong>
+          <span class="role-badge user-role-slot">client</span>
+        </div>
+        <div class="avatar-circle">C</div>
+      </div>
+    </div>
+
+    <div class="admin-content">
+
+      <!-- OVERVIEW PANEL -->
+      <div class="dash-panel active" id="c-overview">
+        <div class="welcome-banner">
+          <div>
+            <h2>Welcome back, <span class="user-name-slot">Client</span> 👋</h2>
+            <p>Here's a snapshot of where your projects stand with Stackly.</p>
+          </div>
+          <a href="contact.html" class="btn btn-primary">Contact Consultant</a>
+        </div>
+
+        <div class="stat-cards">
+          <div class="stat-card">
+            <div class="icon"><i class="fa-solid fa-diagram-project"></i></div>
+            <h3>3</h3>
+            <span>Active Projects</span>
+          </div>
+          <div class="stat-card">
+            <div class="icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+            <h3>1</h3>
+            <span>Pending Invoices</span>
+          </div>
+          <div class="stat-card">
+            <div class="icon"><i class="fa-solid fa-calendar-check"></i></div>
+            <h3>2</h3>
+            <span>Upcoming Consultations</span>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <div class="panel-card-head">
+            <h4>Project Progress</h4>
+            <a href="#" data-panel="c-projects">View All</a>
+          </div>
+          <div class="progress-item">
+            <div class="progress-item-head"><span>Market Analysis</span><span>75%</span></div>
+            <div class="progress-bar-track"><div class="progress-bar-fill" style="width:75%;"></div></div>
+          </div>
+          <div class="progress-item">
+            <div class="progress-item-head"><span>Financial Planning</span><span>40%</span></div>
+            <div class="progress-bar-track"><div class="progress-bar-fill" style="width:40%;"></div></div>
+          </div>
+          <div class="progress-item">
+            <div class="progress-item-head"><span>Business Development Strategy</span><span>20%</span></div>
+            <div class="progress-bar-track"><div class="progress-bar-fill" style="width:20%;"></div></div>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <div class="panel-card-head"><h4>Upcoming Consultations</h4></div>
+          <div class="list-item-row">
+            <div class="list-item-icon"><i class="fa-solid fa-video"></i></div>
+            <div><h6>Quarterly Strategy Review</h6><span>with Michael Roy — 22 Jul 2026, 11:00 AM</span></div>
+          </div>
+          <div class="list-item-row">
+            <div class="list-item-icon"><i class="fa-solid fa-video"></i></div>
+            <div><h6>Financial Planning Check-in</h6><span>with Emily Carter — 28 Jul 2026, 3:00 PM</span></div>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <div class="panel-card-head"><h4>Recent Documents</h4></div>
+          <div class="list-item-row">
+            <div class="list-item-icon"><i class="fa-solid fa-file-pdf"></i></div>
+            <div><h6>Market Analysis Report — Draft v2</h6><span>Updated 3 days ago</span></div>
+            <a href="#" class="list-item-action read-more">Download</a>
+          </div>
+          <div class="list-item-row">
+            <div class="list-item-icon"><i class="fa-solid fa-file-lines"></i></div>
+            <div><h6>Engagement Agreement</h6><span>Signed 2 weeks ago</span></div>
+            <a href="#" class="list-item-action read-more">Download</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECTS PANEL -->
+      <div class="dash-panel" id="c-projects">
+        <div class="panel-card">
+          <div class="panel-card-head"><h4>My Projects</h4></div>
+          <table class="data-table">
+            <thead><tr><th>Project</th><th>Consultant</th><th>Progress</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>Market Analysis</td><td>Michael Roy</td><td>75%</td><td><span class="badge green">On Track</span></td></tr>
+              <tr><td>Financial Planning</td><td>Emily Carter</td><td>40%</td><td><span class="badge yellow">In Progress</span></td></tr>
+              <tr><td>Business Development Strategy</td><td>David Chen</td><td>20%</td><td><span class="badge blue">Starting</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- INVOICES PANEL -->
+      <div class="dash-panel" id="c-invoices">
+        <div class="panel-card">
+          <div class="panel-card-head"><h4>Invoices</h4></div>
+          <table class="data-table">
+            <thead><tr><th>Invoice #</th><th>Description</th><th>Amount</th><th>Due Date</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>INV-2201</td><td>Market Analysis — Phase 1</td><td>₹85,000</td><td>30 Jul 2026</td><td><span class="badge yellow">Pending</span></td></tr>
+              <tr><td>INV-2187</td><td>Onboarding &amp; Setup</td><td>₹40,000</td><td>15 Jun 2026</td><td><span class="badge green">Paid</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- DOCUMENTS PANEL -->
+      <div class="dash-panel" id="c-documents">
+        <div class="panel-card">
+          <div class="panel-card-head"><h4>Documents</h4></div>
+          <div class="list-item-row">
+            <div class="list-item-icon"><i class="fa-solid fa-file-pdf"></i></div>
+            <div><h6>Market Analysis Report — Draft v2</h6><span>Updated 3 days ago</span></div>
+            <a href="#" class="list-item-action read-more">Download</a>
+          </div>
+          <div class="list-item-row">
+            <div class="list-item-icon"><i class="fa-solid fa-file-lines"></i></div>
+            <div><h6>Engagement Agreement</h6><span>Signed 2 weeks ago</span></div>
+            <a href="#" class="list-item-action read-more">Download</a>
+          </div>
+          <div class="list-item-row">
+            <div class="list-item-icon"><i class="fa-solid fa-file-invoice"></i></div>
+            <div><h6>Onboarding Invoice — INV-2187</h6><span>Paid 15 Jun 2026</span></div>
+            <a href="#" class="list-item-action read-more">Download</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SUPPORT PANEL -->
+      <div class="dash-panel" id="c-support">
+        <div class="panel-card" style="max-width:560px;">
+          <div class="panel-card-head"><h4>Contact Your Consultant</h4></div>
+          <form class="modal-form" id="supportForm">
+            <label>Subject<input type="text" placeholder="What do you need help with?" required></label>
+            <label>Message<textarea rows="4" placeholder="Describe your question or request..." required style="width:100%;padding:13px 16px;border:1px solid var(--border);border-radius:4px;font-family:inherit;font-size:14px;resize:vertical;"></textarea></label>
+            <button type="submit" class="btn btn-primary full">Send Message</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- SETTINGS PANEL -->
+      <div class="dash-panel" id="c-settings">
+        <div class="panel-card" style="max-width:520px;">
+          <div class="panel-card-head"><h4>Profile Settings</h4></div>
+          <form class="modal-form settings-form">
+            <label>Full Name<input type="text" class="user-name-slot-input" value="Client User"></label>
+            <label>Email Address<input type="email" class="user-email-slot-input" value="client@example.com"></label>
+            <label>Company<input type="text" placeholder="Your company name"></label>
+            <button type="submit" class="btn btn-primary full">Save Changes</button>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

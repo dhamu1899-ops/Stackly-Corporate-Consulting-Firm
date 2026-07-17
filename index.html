@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stackly - Corporate Consulting Firm</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Page Loader -->
+<div id="pageLoader">
+  <img src="logo-mark.svg" class="loader-logo" alt="Stackly">
+  <span class="loader-brandname">Stackly</span>
+  <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+</div>
+
+<!-- Top Info Bar -->
+<div class="topbar">
+  <div class="container topbar-inner">
+    <a href="index.html" class="logo-block">
+      <div class="logo-icon"><img src="logo-mark.svg" alt="Stackly logo"></div>
+      <div class="logo-text">
+        <h1>STACKLY<span>.</span></h1>
+        <p>Corporate Consulting Firm</p>
+      </div>
+    </a>
+
+    <div class="topbar-info">
+      <div class="info-item">
+        <i class="fa-solid fa-location-dot"></i>
+        <div>
+          <strong>18, Omalur Main Road</strong>
+          <span>Salem, Tamil Nadu 636007</span>
+        </div>
+      </div>
+      <div class="info-item">
+        <i class="fa-solid fa-phone"></i>
+        <div>
+          <strong>1800 123 4567</strong>
+          <span>Toll Free</span>
+        </div>
+      </div>
+      <button class="btn btn-primary" id="quickContactBtn" type="button">Request Call Back</button>
+    </div>
+  </div>
+</div>
+
+<!-- Navigation -->
+<nav class="navbar" id="navbar">
+  <div class="container navbar-inner">
+    <a href="index.html" class="mobile-logo"><img src="logo-mark.svg" alt="Stackly logo" class="mobile-logo-icon">STACKLY<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+      <i class="fa-solid fa-bars menu-icon-open"></i>
+      <i class="fa-solid fa-xmark menu-icon-close"></i>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" data-page="index">Home</a></li>
+      <li><a href="about.html" data-page="about">About</a></li>
+      <li><a href="services.html" data-page="services">Services</a></li>
+      <li><a href="team.html" data-page="team">Team</a></li>
+      <li><a href="blog.html" data-page="blog">Blog</a></li>
+      <li><a href="contact.html" data-page="contact">Contact</a></li>
+      <li class="nav-login-item"><a href="login.html" data-page="login"><i class="fa-solid fa-user"></i> Login</a></li>
+    </ul>
+    <a href="login.html" class="btn btn-login"><i class="fa-solid fa-user"></i> Login</a>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="heroSlider">
+  <button class="hero-arrow left" id="heroPrev"><i class="fa-solid fa-chevron-left"></i></button>
+  <button class="hero-arrow right" id="heroNext"><i class="fa-solid fa-chevron-right"></i></button>
+  <div class="hero-overlay"></div>
+  <img class="hero-img" id="heroImg" src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?q=80&w=1400&auto=format&fit=crop" alt="Consulting">
+  <div class="container hero-content">
+    <h2 id="heroTitle">Your Finances are<br>Our Responsibilities</h2>
+    <p id="heroText">Stackly is one of the world's top corporate consulting firms.<br>We help global leaders with their organization's most critical<br>issues and opportunities.</p>
+    <a href="services.html" class="btn btn-primary">Our Services</a>
+  </div>
+  <div class="hero-dots" id="heroDots"></div>
+</section>
+
+<!-- What We Do -->
+<section class="section what-we-do">
+  <div class="container split">
+    <div class="split-text reveal">
+      <h3 class="section-title reveal">What We Do</h3>
+      <h4 class="accent-text">Corporate consulting built around your growth</h4>
+      <p>Stackly partners with businesses of every size to solve complex financial and strategic challenges. Our consultants combine deep market research with hands-on execution.</p>
+      <p>From market entry to investment planning, we bring the analysis, structure, and discipline your organization needs to move forward with confidence.</p>
+      <a href="services.html" class="btn btn-primary">View All Services</a>
+    </div>
+    <div class="split-grid reveal-stagger">
+      <div class="grid-card" style="background-image:url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=600&auto=format&fit=crop')">
+        <span>Market Analysis</span>
+      </div>
+      <div class="grid-card" style="background-image:url('https://images.unsplash.com/photo-1573497491208-6b1acb260507?q=80&w=600&auto=format&fit=crop')">
+        <span>Business Development</span>
+      </div>
+      <div class="grid-card" style="background-image:url('https://images.unsplash.com/photo-1556157382-97eda2d62296?q=80&w=600&auto=format&fit=crop')">
+        <span>General Consultancy</span>
+      </div>
+      <div class="grid-card" style="background-image:url('https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=600&auto=format&fit=crop')">
+        <span>Investment Management</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Expert Stats -->
+<section class="section expert-stats">
+  <div class="container split">
+    <div class="split-text reveal">
+      <h3 class="section-title reveal">We Are Expert In<br>Marketing &amp; Investment</h3>
+      <h4 class="accent-text">Trusted by growing businesses across industries</h4>
+      <p>Our team of strategists, analysts, and financial experts works closely with clients to identify opportunities, manage risk, and turn strategy into measurable results. Every engagement is backed by data, experience, and a commitment to long-term success.</p>
+      <a href="about.html" class="read-more">Read More</a>
+    </div>
+    <div class="stats-list">
+      <div class="stat-item">
+        <i class="fa-solid fa-award"></i>
+        <div class="stat-text">
+          <strong>Winning Awards</strong>
+          <span>Depend on market risk</span>
+        </div>
+        <div class="stat-num" data-count="14">0</div>
+      </div>
+      <div class="stat-item">
+        <i class="fa-solid fa-clipboard-list"></i>
+        <div class="stat-text">
+          <strong>Successfull Projects</strong>
+          <span>Market risk depend</span>
+        </div>
+        <div class="stat-num" data-count="1200" data-suffix="+">0</div>
+      </div>
+      <div class="stat-item">
+        <i class="fa-solid fa-user-group"></i>
+        <div class="stat-text">
+          <strong>Satisfied Customers</strong>
+          <span>Market risk depend</span>
+        </div>
+        <div class="stat-num" data-count="100" data-suffix="%">0</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Practice Area -->
+<section class="section practice-area">
+  <div class="container">
+    <h3 class="section-title reveal">Our Practice Area</h3>
+    <p class="section-desc">Stackly delivers focused consulting across the practice areas that matter most to growing businesses — from market research to financial strategy.</p>
+    <div class="practice-grid" id="practiceGrid">
+      <div class="practice-card" style="background-image:url('https://images.unsplash.com/photo-1560264280-88b68371db39?q=80&w=500&auto=format&fit=crop')">
+        <span>Market Analysis</span>
+      </div>
+      <div class="practice-card" style="background-image:url('https://images.unsplash.com/photo-1554224155-1696413565d3?q=80&w=500&auto=format&fit=crop')">
+        <span>Business Development</span>
+      </div>
+      <div class="practice-card" style="background-image:url('https://images.unsplash.com/photo-1573497620053-ea5300f94f21?q=80&w=500&auto=format&fit=crop')">
+        <span>General Consultancy</span>
+      </div>
+      <div class="practice-card" style="background-image:url('https://images.unsplash.com/photo-1543269865-cbf427effbad?q=80&w=500&auto=format&fit=crop')">
+        <span>Financial Analysis</span>
+      </div>
+    </div>
+    <div class="pagination-arrows">
+      <button id="practicePrev"><i class="fa-solid fa-chevron-left"></i></button>
+      <button id="practiceNext"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- Latest Projects -->
+<section class="section latest-projects">
+  <div class="container">
+    <h3 class="section-title light">Latest Projects</h3>
+    <div class="projects-grid reveal-stagger">
+      <div class="project-card">
+        <img src="https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?q=80&w=500&auto=format&fit=crop" alt="Finance Consultancy">
+        <h5>Finance Consultancy</h5>
+        <p>latest project</p>
+      </div>
+      <div class="project-card">
+        <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?q=80&w=500&auto=format&fit=crop" alt="General consultancy">
+        <h5>General consultancy</h5>
+        <p>latest project</p>
+      </div>
+      <div class="project-card">
+        <img src="https://images.unsplash.com/photo-1573497019940-4f2a3d3d4a8d?q=80&w=500&auto=format&fit=crop" alt="Market research">
+        <h5>Market research</h5>
+        <p>latest projects</p>
+      </div>
+      <div class="project-card">
+        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=500&auto=format&fit=crop" alt="Financial Consultancy">
+        <h5>Financial Consultancy</h5>
+        <p>latest project</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonial -->
+<section class="section testimonial">
+  <div class="container testimonial-inner reveal">
+    <img class="testimonial-avatar" id="testiAvatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=200&auto=format&fit=crop" alt="Client">
+    <div class="testimonial-content">
+      <div class="testimonial-header">
+        <h3>What our client says</h3>
+        <div class="pagination-arrows light">
+          <button id="testiPrev"><i class="fa-solid fa-chevron-left"></i></button>
+          <button id="testiNext"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+      <div class="testimonial-body">
+        <i class="fa-solid fa-quote-left quote-icon"></i>
+        <p id="testiText">Osed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci sed quia non numquam qui ratione voluptatem sequi nesciunt. Neque porro quisquam est.</p>
+        <span class="testimonial-name" id="testiName">-Robert Joe</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Latest Blogs -->
+<section class="section latest-blogs">
+  <div class="container">
+    <h3 class="section-title reveal">Latest Blogs</h3>
+    <div class="blogs-grid">
+      <div class="blog-card">
+        <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=500&auto=format&fit=crop" alt="Blog">
+        <span class="blog-meta">26 July 2024 &nbsp;&nbsp; Investment Guidance , Profit &amp; Wealth</span>
+        <h5>The Future of Market Analysis in a Data-Driven World.</h5>
+        <a href="blog.html" class="read-more">Read More</a>
+      </div>
+      <div class="blog-card">
+        <img src="https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?q=80&w=500&auto=format&fit=crop" alt="Blog">
+        <span class="blog-meta">13 July 2024 &nbsp;&nbsp; Banking Sector , Business Analysis</span>
+        <h5>5 Business Development Strategies That Actually Work.</h5>
+        <a href="blog.html" class="read-more">Read More</a>
+      </div>
+      <div class="blog-list">
+        <div class="blog-list-item">
+          <h6>Understanding Risk in Modern Investment Portfolios</h6>
+          <span>Recent &nbsp; Banking Sector , Consultancy</span>
+        </div>
+        <div class="blog-list-item">
+          <h6>Why General Consultancy Still Matters for Growing Firms</h6>
+          <span>Recent &nbsp; Investment , Profit &amp; Wealth</span>
+        </div>
+        <div class="blog-list-item">
+          <h6>Financial Planning Tips for Small Business Owners</h6>
+          <span>Recent &nbsp; Consultancy , Profit &amp; Wealth</span>
+        </div>
+        <a href="blog.html" class="read-all">Read All Blogs</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Partners -->
+<section class="section partners">
+  <div class="container">
+    <h3 class="section-title reveal" style="text-align:center;">Our Partners</h3>
+    <p class="section-desc reveal" style="margin:0 auto 40px;text-align:center;">Trusted by ambitious companies across every industry we serve.</p>
+  </div>
+  <div class="marquee">
+    <div class="marquee-track">
+      <div class="partner-logo"><i class="fa-solid fa-shield-halved"></i> LEGACY GROUP</div>
+      <div class="partner-logo"><i class="fa-solid fa-chart-simple"></i> TRADEQUIP</div>
+      <div class="partner-logo"><i class="fa-solid fa-water"></i> ATLANTIS</div>
+      <div class="partner-logo"><i class="fa-solid fa-bolt"></i> VIRTUS</div>
+      <div class="partner-logo"><i class="fa-solid fa-dove"></i> BlueBird</div>
+      <div class="partner-logo"><i class="fa-solid fa-cube"></i> PURSHO</div>
+      <div class="partner-logo"><i class="fa-solid fa-shield-halved"></i> LEGACY GROUP</div>
+      <div class="partner-logo"><i class="fa-solid fa-chart-simple"></i> TRADEQUIP</div>
+      <div class="partner-logo"><i class="fa-solid fa-water"></i> ATLANTIS</div>
+      <div class="partner-logo"><i class="fa-solid fa-bolt"></i> VIRTUS</div>
+      <div class="partner-logo"><i class="fa-solid fa-dove"></i> BlueBird</div>
+      <div class="partner-logo"><i class="fa-solid fa-cube"></i> PURSHO</div>
+    </div>
+  </div>
+</section>
+
+<!-- Map -->
+<section class="map-section">
+  <iframe
+    src="https://www.google.com/maps?q=Omalur%20Main%20Road,%20Hasthampatti,%20Salem,%20Tamil%20Nadu%20636007&output=embed"
+    width="100%" height="380" style="border:0;" allowfullscreen="" loading="lazy">
+  </iframe>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <a href="index.html" class="logo-block">
+        <div class="logo-icon"><img src="logo-mark.svg" alt="Stackly logo"></div>
+        <div class="logo-text">
+          <h1>STACKLY<span>.</span></h1>
+          <p>Corporate Consulting Firm</p>
+        </div>
+      </a>
+      <p class="footer-desc">Stackly helps organizations across Salem and beyond navigate complex financial and strategic decisions with clarity, structure, and measurable results.</p>
+      <a href="about.html" class="read-more">Read More</a>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="team.html">Our Team</a></li>
+        <li><a href="contact.html">Request call back</a></li>
+        <li><a href="contact.html">Contact us</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html">Online Consultancy</a></li>
+        <li><a href="services.html">Investment Planning</a></li>
+        <li><a href="services.html">Financial Analysis</a></li>
+        <li><a href="services.html">General Consultancy</a></li>
+        <li><a href="services.html">Business Development</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Subscribe Newsletter</h4>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" id="newsletterEmail" placeholder="Your email address" required>
+        <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+      </form>
+      <p class="form-msg" id="newsletterMsg"></p>
+      <div class="footer-social">
+        <a href="404.html"><svg class="icon-x" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        <a href="404.html"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="404.html"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="404.html"><i class="fa-brands fa-google"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <span>Copyright &copy; Stackly 2026. All rights reserved.</span>
+      <span>Designed by Stackly</span>
+    </div>
+  </div>
+  <button class="scroll-top" id="scrollTop"><i class="fa-solid fa-angle-up"></i></button>
+</footer>
+
+<!-- Quick Contact Modal -->
+<div class="modal-overlay" id="quickContactModal">
+  <div class="modal-box">
+    <button class="modal-close" id="quickContactClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <h1 style="font-size:20px;margin-bottom:6px;">Request a Call Back</h1>
+    <p class="auth-sub" style="margin-bottom:22px;">Share your details and a Stackly consultant will call you within one business day.</p>
+    <form class="modal-form" id="quickContactForm" novalidate>
+      <label>Full Name<input type="text" name="name" placeholder="Your name" required></label>
+      <label>Phone Number<input type="tel" name="phone" placeholder="Your phone number" required></label>
+      <label>Email Address<input type="email" name="email" placeholder="you@example.com" required></label>
+      <button type="submit" class="btn btn-primary full">Request Call Back</button>
+      <p class="form-msg" id="quickContactMsg"></p>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign Up - Stackly</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="pageLoader">
+  <img src="logo-mark.svg" class="loader-logo" alt="Stackly">
+  <span class="loader-brandname">Stackly</span>
+  <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+</div>
+
+<div class="auth-toolbar">
+  <a href="index.html" class="icon-btn" aria-label="Close">
+    <i class="fa-solid fa-xmark"></i>
+  </a>
+</div>
+
+<div class="auth-page">
+  <div class="auth-brand-panel">
+    <a href="index.html" class="logo-block auth-brand-logo">
+      <div class="logo-icon on-dark"><img src="logo-mark.svg" alt="Stackly logo"></div>
+      <div class="logo-text"><h1>STACKLY<span>.</span></h1></div>
+    </a>
+    <h2>Join the Stackly network</h2>
+    <p>Create your account to get a personalized workspace — whether you're a client tracking a project or a consultant managing your practice.</p>
+    <ul class="auth-points">
+      <li><i class="fa-solid fa-check"></i> Free client onboarding, no setup fees</li>
+      <li><i class="fa-solid fa-check"></i> Secure, role-based access from day one</li>
+      <li><i class="fa-solid fa-check"></i> Get matched with the right consultant</li>
+    </ul>
+  </div>
+
+  <div class="auth-form-panel">
+    <div class="auth-form-box">
+      <a href="index.html" class="auth-logo-mobile">
+        <div class="logo-icon"><img src="logo-mark.svg" alt="Stackly logo"></div>
+        <div class="logo-text"><h1 style="font-size:18px;">STACKLY<span>.</span></h1></div>
+      </a>
+
+      <h1>Create Your Account</h1>
+      <p class="auth-sub">Select your role and fill in your details to get started.</p>
+
+      <div class="modal-tabs">
+        <button type="button" class="modal-tab active" data-role="client">Client</button>
+        <button type="button" class="modal-tab" data-role="admin">Admin</button>
+      </div>
+
+      <form class="modal-form" id="signupPageForm" novalidate>
+        <label>Full Name
+          <input type="text" name="name" placeholder="John Doe" required>
+        </label>
+        <span class="field-error" data-error-for="name"></span>
+        <label>Email Address
+          <input type="email" name="email" placeholder="you@example.com" required>
+        </label>
+        <span class="field-error" data-error-for="email"></span>
+        <label>Password
+          <input type="password" name="password" placeholder="••••••••" required minlength="6">
+        </label>
+        <span class="field-error" data-error-for="password"></span>
+        <label>Confirm Password
+          <input type="password" name="confirm" placeholder="••••••••" required minlength="6">
+        </label>
+        <span class="field-error" data-error-for="confirm"></span>
+        <div class="terms-row">
+          <input type="checkbox" name="terms" id="termsCheck" required>
+          <label for="termsCheck">I agree to Stackly's Terms &amp; Conditions and Privacy Policy.</label>
+        </div>
+        <span class="field-error" data-error-for="terms"></span>
+        <button type="submit" class="btn btn-primary full">Create Account</button>
+        <p class="form-msg" id="signupPageMsg"></p>
+      </form>
+
+      <div class="auth-divider">or</div>
+      <p class="auth-switch">Already have an account? <a href="login.html">Login</a></p>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

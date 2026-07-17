@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Team - Stackly</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="pageLoader">
+  <img src="logo-mark.svg" class="loader-logo" alt="Stackly">
+  <span class="loader-brandname">Stackly</span>
+  <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+</div>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <a href="index.html" class="logo-block">
+      <div class="logo-icon"><img src="logo-mark.svg" alt="Stackly logo"></div>
+      <div class="logo-text"><h1>STACKLY<span>.</span></h1><p>Corporate Consulting Firm</p></div>
+    </a>
+    <div class="topbar-info">
+      <div class="info-item"><i class="fa-solid fa-location-dot"></i><div><strong>18, Omalur Main Road</strong><span>Salem, Tamil Nadu 636007</span></div></div>
+      <div class="info-item"><i class="fa-solid fa-phone"></i><div><strong>1800 123 4567</strong><span>Toll Free</span></div></div>
+      <button class="btn btn-primary" id="quickContactBtn" type="button">Request Call Back</button>
+    </div>
+  </div>
+</div>
+
+<nav class="navbar" id="navbar">
+  <div class="container navbar-inner">
+    <a href="index.html" class="mobile-logo"><img src="logo-mark.svg" alt="Stackly logo" class="mobile-logo-icon">STACKLY<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu"><i class="fa-solid fa-bars menu-icon-open"></i><i class="fa-solid fa-xmark menu-icon-close"></i></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" data-page="index">Home</a></li>
+      <li><a href="about.html" data-page="about">About</a></li>
+      <li><a href="services.html" data-page="services">Services</a></li>
+      <li><a href="team.html" data-page="team">Team</a></li>
+      <li><a href="blog.html" data-page="blog">Blog</a></li>
+      <li><a href="contact.html" data-page="contact">Contact</a></li>
+      <li class="nav-login-item"><a href="login.html" data-page="login"><i class="fa-solid fa-user"></i> Login</a></li>
+    </ul>
+    <a href="login.html" class="btn btn-login"><i class="fa-solid fa-user"></i> Login</a>
+  </div>
+</nav>
+
+<section class="page-banner" style="background-image:url('https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=1400&auto=format&fit=crop')">
+  <div class="container page-banner-content reveal">
+    <h1>Our Team</h1>
+    <div class="breadcrumb"><a href="index.html">Home</a><i class="fa-solid fa-chevron-right"></i>Team</div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h3 class="section-title reveal" style="text-align:center;">Meet The Experts</h3>
+    <p class="section-desc" style="margin:0 auto 30px;text-align:center;">A team of experienced strategists, analysts, and advisors dedicated to your success.</p>
+
+    <div class="team-filters" style="justify-content:center;">
+      <button class="team-filter active" data-dept="all">All</button>
+      <button class="team-filter" data-dept="leadership">Leadership</button>
+      <button class="team-filter" data-dept="consulting">Consulting</button>
+      <button class="team-filter" data-dept="finance">Finance</button>
+    </div>
+
+    <div class="team-grid reveal-stagger" id="teamGrid">
+      <div class="team-card" data-dept="leadership">
+        <div class="team-photo">
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=500&auto=format&fit=crop" alt="Team member">
+          <div class="team-social">
+            <a href="404.html"><svg class="icon-x" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+            <a href="404.html"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <h5>Robert Joe</h5>
+        <span>Chief Executive Officer</span>
+      </div>
+      <div class="team-card" data-dept="leadership">
+        <div class="team-photo">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=500&auto=format&fit=crop" alt="Team member">
+          <div class="team-social">
+            <a href="404.html"><svg class="icon-x" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+            <a href="404.html"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <h5>Sarah Miles</h5>
+        <span>Chief Operating Officer</span>
+      </div>
+      <div class="team-card" data-dept="consulting">
+        <div class="team-photo">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=500&auto=format&fit=crop" alt="Team member">
+          <div class="team-social">
+            <a href="404.html"><svg class="icon-x" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+            <a href="404.html"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <h5>David Chen</h5>
+        <span>Senior Business Consultant</span>
+      </div>
+      <div class="team-card" data-dept="finance">
+        <div class="team-photo">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=500&auto=format&fit=crop" alt="Team member">
+          <div class="team-social">
+            <a href="404.html"><svg class="icon-x" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+            <a href="404.html"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <h5>Emily Carter</h5>
+        <span>Financial Analyst</span>
+      </div>
+      <div class="team-card" data-dept="consulting">
+        <div class="team-photo">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=500&auto=format&fit=crop" alt="Team member">
+          <div class="team-social">
+            <a href="404.html"><svg class="icon-x" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+            <a href="404.html"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <h5>Michael Roy</h5>
+        <span>Market Research Lead</span>
+      </div>
+      <div class="team-card" data-dept="finance">
+        <div class="team-photo">
+          <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=500&auto=format&fit=crop" alt="Team member">
+          <div class="team-social">
+            <a href="404.html"><svg class="icon-x" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+            <a href="404.html"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <h5>Alan Fischer</h5>
+        <span>Investment Strategist</span>
+      </div>
+      <div class="team-card" data-dept="consulting">
+        <div class="team-photo">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=500&auto=format&fit=crop" alt="Team member">
+          <div class="team-social">
+            <a href="404.html"><svg class="icon-x" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+            <a href="404.html"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <h5>Grace Lin</h5>
+        <span>General Consultant</span>
+      </div>
+      <div class="team-card" data-dept="leadership">
+        <div class="team-photo">
+          <img src="https://images.unsplash.com/photo-1519345182560-3f2917c472ef?q=80&w=500&auto=format&fit=crop" alt="Team member">
+          <div class="team-social">
+            <a href="404.html"><svg class="icon-x" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+            <a href="404.html"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <h5>James Walker</h5>
+        <span>Head of Business Development</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-banner reveal">
+  <div class="container">
+    <h3>Want to join our team?</h3>
+    <p>We're always looking for talented consultants and analysts to grow with us.</p>
+    <a href="contact.html" class="btn btn-primary">Get In Touch</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <a href="index.html" class="logo-block">
+        <div class="logo-icon"><img src="logo-mark.svg" alt="Stackly logo"></div>
+        <div class="logo-text"><h1>STACKLY<span>.</span></h1><p>Corporate Consulting Firm</p></div>
+      </a>
+      <p class="footer-desc">Stackly helps organizations across Salem and beyond navigate complex financial and strategic decisions with clarity, structure, and measurable results.</p>
+      <a href="about.html" class="read-more">Read More</a>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="team.html">Our Team</a></li>
+        <li><a href="contact.html">Request call back</a></li>
+        <li><a href="contact.html">Contact us</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html">Online Consultancy</a></li>
+        <li><a href="services.html">Investment Planning</a></li>
+        <li><a href="services.html">Financial Analysis</a></li>
+        <li><a href="services.html">General Consultancy</a></li>
+        <li><a href="services.html">Business Development</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Subscribe Newsletter</h4>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" id="newsletterEmail" placeholder="Your email address" required>
+        <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+      </form>
+      <p class="form-msg" id="newsletterMsg"></p>
+      <div class="footer-social">
+        <a href="404.html"><svg class="icon-x" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        <a href="404.html"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="404.html"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="404.html"><i class="fa-brands fa-google"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <span>Copyright &copy; Stackly 2026. All rights reserved.</span>
+      <span>Designed by Stackly</span>
+    </div>
+  </div>
+  <button class="scroll-top" id="scrollTop"><i class="fa-solid fa-angle-up"></i></button>
+</footer>
+
+<div class="modal-overlay" id="quickContactModal">
+  <div class="modal-box">
+    <button class="modal-close" id="quickContactClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <h1 style="font-size:20px;margin-bottom:6px;">Request a Call Back</h1>
+    <p class="auth-sub" style="margin-bottom:22px;">Share your details and a Stackly consultant will call you within one business day.</p>
+    <form class="modal-form" id="quickContactForm" novalidate>
+      <label>Full Name<input type="text" name="name" placeholder="Your name" required></label>
+      <label>Phone Number<input type="tel" name="phone" placeholder="Your phone number" required></label>
+      <label>Email Address<input type="email" name="email" placeholder="you@example.com" required></label>
+      <button type="submit" class="btn btn-primary full">Request Call Back</button>
+      <p class="form-msg" id="quickContactMsg"></p>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

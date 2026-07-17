@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard - Stackly</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-role="admin">
+
+<div id="pageLoader">
+  <img src="logo-mark.svg" class="loader-logo" alt="Stackly">
+  <span class="loader-brandname">Stackly</span>
+  <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+</div>
+
+<div class="admin-wrapper">
+  <!-- Sidebar -->
+  <aside class="admin-sidebar">
+    <div class="sidebar-header">
+      <a href="index.html" class="logo-block">
+        <div class="logo-icon on-dark"><img src="logo-mark.svg" alt="Stackly logo"></div>
+        <div class="logo-text"><h1>STACKLY<span>.</span></h1><p>Admin Panel</p></div>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu"><i class="fa-solid fa-bars menu-icon-open"></i><i class="fa-solid fa-xmark menu-icon-close"></i></button>
+    </div>
+    <div class="admin-nav-wrap" id="navLinks">
+      <nav class="admin-nav">
+        <a href="#" data-panel="panel-dashboard" data-title="Dashboard" class="active"><i class="fa-solid fa-grip"></i> Dashboard</a>
+        <a href="#" data-panel="panel-clients" data-title="Clients"><i class="fa-solid fa-users"></i> Clients</a>
+        <a href="#" data-panel="panel-consultants" data-title="Consultants"><i class="fa-solid fa-user-tie"></i> Consultants</a>
+        <a href="#" data-panel="panel-projects" data-title="Projects"><i class="fa-solid fa-diagram-project"></i> Projects</a>
+        <a href="#" data-panel="panel-invoices" data-title="Invoices"><i class="fa-solid fa-file-invoice-dollar"></i> Invoices</a>
+        <a href="#" data-panel="panel-reports" data-title="Reports"><i class="fa-solid fa-chart-line"></i> Reports</a>
+        <a href="#" data-panel="panel-settings" data-title="Settings"><i class="fa-solid fa-gear"></i> Settings</a>
+      </nav>
+      <button class="logout-btn"><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
+    </div>
+  </aside>
+
+  <!-- Main -->
+  <main class="admin-main">
+    <div class="admin-topbar">
+      <h2 id="dashPageTitle">Dashboard</h2>
+      <div class="admin-user">
+        <div class="user-meta">
+          <strong class="user-name-slot">Admin User</strong>
+          <span class="role-badge user-role-slot">admin</span>
+        </div>
+        <div class="avatar-circle">A</div>
+      </div>
+    </div>
+
+    <div class="admin-content">
+
+      <!-- DASHBOARD PANEL -->
+      <div class="dash-panel active" id="panel-dashboard">
+        <div class="stat-cards">
+          <div class="stat-card">
+            <div class="icon"><i class="fa-solid fa-users"></i></div>
+            <h3>128</h3>
+            <span>Total Clients</span>
+          </div>
+          <div class="stat-card">
+            <div class="icon"><i class="fa-solid fa-diagram-project"></i></div>
+            <h3>34</h3>
+            <span>Active Projects</span>
+          </div>
+          <div class="stat-card">
+            <div class="icon"><i class="fa-solid fa-sack-dollar"></i></div>
+            <h3>₹18.4L</h3>
+            <span>Monthly Revenue</span>
+          </div>
+          <div class="stat-card">
+            <div class="icon"><i class="fa-solid fa-user-tie"></i></div>
+            <h3>22</h3>
+            <span>Consultants Onboard</span>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <div class="panel-card-head">
+            <h4>Recent Clients</h4>
+            <a href="#" data-panel="panel-clients">View All</a>
+          </div>
+          <table class="data-table">
+            <thead><tr><th>Name</th><th>Company</th><th>Project</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>Karthik Raman</td><td>Velan Textiles</td><td>Market Analysis</td><td><span class="badge green">Active</span></td></tr>
+              <tr><td>Priya Suresh</td><td>Suresh Foods Pvt Ltd</td><td>Financial Analysis</td><td><span class="badge yellow">Onboarding</span></td></tr>
+              <tr><td>Arun Kumar</td><td>Kumar Auto Components</td><td>Business Development</td><td><span class="badge green">Active</span></td></tr>
+              <tr><td>Divya Sivakumar</td><td>Sivakumar Exports</td><td>Risk Management</td><td><span class="badge blue">Review</span></td></tr>
+              <tr><td>Mohammed Rafi</td><td>Rafi Logistics</td><td>General Consultancy</td><td><span class="badge green">Active</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="panel-card">
+          <div class="panel-card-head">
+            <h4>Project Progress</h4>
+            <a href="#" data-panel="panel-projects">View All</a>
+          </div>
+          <div class="progress-item">
+            <div class="progress-item-head"><span>Velan Textiles — Market Analysis</span><span>80%</span></div>
+            <div class="progress-bar-track"><div class="progress-bar-fill" style="width:80%;"></div></div>
+          </div>
+          <div class="progress-item">
+            <div class="progress-item-head"><span>Suresh Foods — Financial Setup</span><span>35%</span></div>
+            <div class="progress-bar-track"><div class="progress-bar-fill" style="width:35%;"></div></div>
+          </div>
+          <div class="progress-item">
+            <div class="progress-item-head"><span>Kumar Auto — Growth Strategy</span><span>62%</span></div>
+            <div class="progress-bar-track"><div class="progress-bar-fill" style="width:62%;"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CLIENTS PANEL -->
+      <div class="dash-panel" id="panel-clients">
+        <div class="panel-card">
+          <div class="panel-card-head"><h4>All Clients</h4></div>
+          <table class="data-table">
+            <thead><tr><th>Name</th><th>Company</th><th>Email</th><th>Projects</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>Karthik Raman</td><td>Velan Textiles</td><td>karthik@velantex.in</td><td>2</td><td><span class="badge green">Active</span></td></tr>
+              <tr><td>Priya Suresh</td><td>Suresh Foods Pvt Ltd</td><td>priya@sureshfoods.in</td><td>1</td><td><span class="badge yellow">Onboarding</span></td></tr>
+              <tr><td>Arun Kumar</td><td>Kumar Auto Components</td><td>arun@kumarauto.in</td><td>3</td><td><span class="badge green">Active</span></td></tr>
+              <tr><td>Divya Sivakumar</td><td>Sivakumar Exports</td><td>divya@sivakumarexports.in</td><td>1</td><td><span class="badge blue">Review</span></td></tr>
+              <tr><td>Mohammed Rafi</td><td>Rafi Logistics</td><td>rafi@rafilogistics.in</td><td>2</td><td><span class="badge green">Active</span></td></tr>
+              <tr><td>Lakshmi Narayanan</td><td>Narayanan Textiles</td><td>lakshmi@narayanantex.in</td><td>1</td><td><span class="badge red">Inactive</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- CONSULTANTS PANEL -->
+      <div class="dash-panel" id="panel-consultants">
+        <div class="panel-card">
+          <div class="panel-card-head"><h4>Our Consultants</h4></div>
+          <table class="data-table">
+            <thead><tr><th>Name</th><th>Specialization</th><th>Active Projects</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>David Chen</td><td>Business Development</td><td>5</td><td><span class="badge green">Available</span></td></tr>
+              <tr><td>Emily Carter</td><td>Financial Analysis</td><td>4</td><td><span class="badge green">Available</span></td></tr>
+              <tr><td>Michael Roy</td><td>Market Research</td><td>6</td><td><span class="badge yellow">Fully Booked</span></td></tr>
+              <tr><td>Alan Fischer</td><td>Investment Strategy</td><td>3</td><td><span class="badge green">Available</span></td></tr>
+              <tr><td>Grace Lin</td><td>General Consultancy</td><td>5</td><td><span class="badge yellow">Fully Booked</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- PROJECTS PANEL -->
+      <div class="dash-panel" id="panel-projects">
+        <div class="panel-card">
+          <div class="panel-card-head"><h4>All Projects</h4></div>
+          <table class="data-table">
+            <thead><tr><th>Project</th><th>Client</th><th>Consultant</th><th>Deadline</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>Market Analysis</td><td>Velan Textiles</td><td>Michael Roy</td><td>28 Aug 2026</td><td><span class="badge green">On Track</span></td></tr>
+              <tr><td>Financial Setup</td><td>Suresh Foods</td><td>Emily Carter</td><td>05 Sep 2026</td><td><span class="badge yellow">At Risk</span></td></tr>
+              <tr><td>Growth Strategy</td><td>Kumar Auto</td><td>David Chen</td><td>15 Sep 2026</td><td><span class="badge green">On Track</span></td></tr>
+              <tr><td>Risk Assessment</td><td>Sivakumar Exports</td><td>Alan Fischer</td><td>22 Sep 2026</td><td><span class="badge blue">Review</span></td></tr>
+              <tr><td>Operations Audit</td><td>Rafi Logistics</td><td>Grace Lin</td><td>30 Sep 2026</td><td><span class="badge green">On Track</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- INVOICES PANEL -->
+      <div class="dash-panel" id="panel-invoices">
+        <div class="panel-card">
+          <div class="panel-card-head"><h4>Invoices</h4></div>
+          <table class="data-table">
+            <thead><tr><th>Invoice #</th><th>Client</th><th>Amount</th><th>Date</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>INV-1042</td><td>Velan Textiles</td><td>₹1,85,000</td><td>05 Jul 2026</td><td><span class="badge green">Paid</span></td></tr>
+              <tr><td>INV-1043</td><td>Suresh Foods</td><td>₹95,000</td><td>08 Jul 2026</td><td><span class="badge yellow">Pending</span></td></tr>
+              <tr><td>INV-1044</td><td>Kumar Auto</td><td>₹2,40,000</td><td>10 Jul 2026</td><td><span class="badge green">Paid</span></td></tr>
+              <tr><td>INV-1045</td><td>Sivakumar Exports</td><td>₹1,10,000</td><td>12 Jul 2026</td><td><span class="badge red">Overdue</span></td></tr>
+              <tr><td>INV-1046</td><td>Rafi Logistics</td><td>₹1,60,000</td><td>15 Jul 2026</td><td><span class="badge yellow">Pending</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- REPORTS PANEL -->
+      <div class="dash-panel" id="panel-reports">
+        <div class="panel-card">
+          <div class="panel-card-head"><h4>Revenue — Last 6 Months</h4></div>
+          <canvas id="revenueChart" height="90"></canvas>
+        </div>
+        <div class="stat-cards">
+          <div class="stat-card"><div class="icon"><i class="fa-solid fa-arrow-trend-up"></i></div><h3>+18%</h3><span>Revenue Growth (QoQ)</span></div>
+          <div class="stat-card"><div class="icon"><i class="fa-solid fa-handshake"></i></div><h3>92%</h3><span>Client Retention Rate</span></div>
+          <div class="stat-card"><div class="icon"><i class="fa-solid fa-clock"></i></div><h3>18 days</h3><span>Avg. Project Turnaround</span></div>
+        </div>
+      </div>
+
+      <!-- SETTINGS PANEL -->
+      <div class="dash-panel" id="panel-settings">
+        <div class="panel-card" style="max-width:520px;">
+          <div class="panel-card-head"><h4>Profile Settings</h4></div>
+          <form class="modal-form settings-form">
+            <label>Full Name<input type="text" class="user-name-slot-input" value="Admin User"></label>
+            <label>Email Address<input type="email" class="user-email-slot-input" value="admin@stackly.in"></label>
+            <label>Company<input type="text" value="Stackly Consulting"></label>
+            <button type="submit" class="btn btn-primary full">Save Changes</button>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

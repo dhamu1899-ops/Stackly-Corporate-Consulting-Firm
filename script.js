@@ -309,7 +309,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   /* ---------- Scroll-reveal fade-in-up (cards & sections, site-wide) ---------- */
-  const revealTargets = document.querySelectorAll('.reveal, .reveal-stagger');
+  const revealTargets = document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-zoom, .reveal-blur, .reveal-rotate, .reveal-stagger');
   if (revealTargets.length) {
     const revealObserver = new IntersectionObserver((entries, obs) => {
       entries.forEach(entry => {

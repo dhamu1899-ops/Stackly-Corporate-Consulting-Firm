@@ -379,7 +379,6 @@ document.addEventListener('DOMContentLoaded', () => {
       msg.textContent = "Thanks for subscribing! Check your inbox soon.";
       msg.className = 'form-msg success';
       newsletterForm.reset();
-      stacklyGoTo('404.html', 1400);
     });
   }
 
@@ -407,8 +406,8 @@ document.addEventListener('DOMContentLoaded', () => {
       msg.className = 'form-msg success';
       showToast('Message sent successfully!');
       const contactSubmitBtn = contactForm.querySelector('button[type="submit"]');
-      if (contactSubmitBtn) { contactSubmitBtn.disabled = true; contactSubmitBtn.textContent = 'Sending...'; }
-      stacklyGoTo('404.html', 1000);
+      if (contactSubmitBtn) { contactSubmitBtn.disabled = true; contactSubmitBtn.textContent = 'Sent'; }
+      contactForm.reset();
     });
   }
 

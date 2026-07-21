@@ -666,6 +666,7 @@ input::placeholder, textarea::placeholder { color: var(--gray-text); opacity: 1;
 .footer-social {
   display: flex;
   gap: 12px;
+  margin-top: 14px;
 }
 .footer-social a {
   width: 34px;
@@ -1718,6 +1719,13 @@ input::placeholder, textarea::placeholder { color: var(--gray-text); opacity: 1;
   margin: 0;
   white-space: nowrap;
   flex-shrink: 0;
+}
+.auth-form-box .form-row-inline label input[type="checkbox"] {
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  flex-shrink: 0;
+  accent-color: var(--coral);
 }
 .auth-form-box .form-row-inline a { color: var(--coral); font-weight: 600; white-space: nowrap; flex-shrink: 0; }
 .field-error {

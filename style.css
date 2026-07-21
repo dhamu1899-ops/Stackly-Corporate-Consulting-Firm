@@ -188,6 +188,7 @@ input::placeholder, textarea::placeholder { color: var(--gray-text); opacity: 1;
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
+  padding: 6px 0;
 }
 .nav-links {
   display: flex;
@@ -195,9 +196,9 @@ input::placeholder, textarea::placeholder { color: var(--gray-text); opacity: 1;
 }
 .nav-links li a {
   display: block;
-  padding: 13px 16px;
+  padding: 16px 18px;
   color: #d8d8d8;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 600;
   letter-spacing: 0.5px;
   text-transform: uppercase;
@@ -778,6 +779,8 @@ input::placeholder, textarea::placeholder { color: var(--gray-text); opacity: 1;
   color: #fff;
   cursor: pointer;
   font-family: inherit;
+  font-size: 14px;
+  padding: 13px 24px;
   display: flex;
   align-items: center;
   gap: 8px;
@@ -848,7 +851,7 @@ input::placeholder, textarea::placeholder { color: var(--gray-text); opacity: 1;
 
 @media (max-width: 992px) {
   .topbar { display: none; }
-  .navbar { height: 68px; display: flex; align-items: center; }
+  .navbar { height: 72px; display: flex; align-items: center; }
   .navbar-inner { padding: 0 20px; height: 100%; width: 100%; }
   .mobile-logo { display: flex; }
   .menu-toggle { display: block; order: 2; font-size: 24px; }
@@ -857,7 +860,7 @@ input::placeholder, textarea::placeholder { color: var(--gray-text); opacity: 1;
     display: none;
     flex-direction: column;
     position: fixed;
-    top: 68px;
+    top: 72px;
     left: 0;
     right: 0;
     bottom: 0;
@@ -946,6 +949,25 @@ input::placeholder, textarea::placeholder { color: var(--gray-text); opacity: 1;
 }
 .modal-form input:focus { outline: 2px solid var(--coral); border-color: transparent; }
 .btn.full { width: 100%; text-align: center; border: none; cursor: pointer; margin-top: 6px; }
+
+.password-field { position: relative; margin-top: 6px; }
+.password-field input { margin-top: 0; padding-right: 42px; }
+.password-toggle {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: var(--gray-text);
+  cursor: pointer;
+  font-size: 15px;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.password-toggle:hover { color: var(--coral); }
 
 .form-msg {
   margin-top: 12px;
@@ -1431,6 +1453,7 @@ input::placeholder, textarea::placeholder { color: var(--gray-text); opacity: 1;
   grid-template-columns: 1fr 1fr;
   gap: 20px;
 }
+.contact-form .form-field { display: flex; flex-direction: column; }
 .contact-form input,
 .contact-form textarea {
   width: 100%;
@@ -1439,11 +1462,14 @@ input::placeholder, textarea::placeholder { color: var(--gray-text); opacity: 1;
   border-radius: 4px;
   font-family: inherit;
   font-size: 14px;
-  margin-bottom: 20px;
+  margin-bottom: 6px;
 }
 .contact-form textarea { resize: vertical; min-height: 130px; }
 .contact-form input:focus,
 .contact-form textarea:focus { outline: 2px solid var(--coral); border-color: transparent; }
+.contact-form input.input-error,
+.contact-form textarea.input-error { border-color: #ff6b6b; }
+.contact-form .field-error { margin-top: 0; margin-bottom: 14px; }
 .contact-form button { border: none; cursor: pointer; }
 
 /* =========================================================

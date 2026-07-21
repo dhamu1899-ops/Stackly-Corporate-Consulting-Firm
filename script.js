@@ -395,11 +395,24 @@ document.addEventListener('DOMContentLoaded', () => {
 
       const fields = [contactForm.name, contactForm.email, contactForm.subject, contactForm.message];
       fields.forEach(f => f.classList.remove('field-valid'));
+      clearFieldErrors(contactForm, ['name', 'email', 'subject', 'message']);
+      msg.textContent = '';
+      msg.className = 'form-msg';
 
-      if (name.length < 2) { msg.textContent = 'Please enter your name.'; msg.className = 'form-msg error'; return; }
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { msg.textContent = 'Please enter a valid email address.'; msg.className = 'form-msg error'; return; }
-      if (subject.length < 3) { msg.textContent = 'Please enter a subject.'; msg.className = 'form-msg error'; return; }
-      if (message.length < 10) { msg.textContent = 'Message should be at least 10 characters.'; msg.className = 'form-msg error'; return; }
+      let hasError = false;
+      if (!name) { setFieldError(contactForm, 'name', 'Please enter your name.'); hasError = true; }
+      else if (name.length < 2) { setFieldError(contactForm, 'name', 'Name must be at least 2 characters.'); hasError = true; }
+
+      if (!email) { setFieldError(contactForm, 'email', 'Email address is required.'); hasError = true; }
+      else if (!emailRegex.test(email)) { setFieldError(contactForm, 'email', 'Please enter a valid email address.'); hasError = true; }
+
+      if (!subject) { setFieldError(contactForm, 'subject', 'Please enter a subject.'); hasError = true; }
+      else if (subject.length < 3) { setFieldError(contactForm, 'subject', 'Subject must be at least 3 characters.'); hasError = true; }
+
+      if (!message) { setFieldError(contactForm, 'message', 'Please enter your message.'); hasError = true; }
+      else if (message.length < 10) { setFieldError(contactForm, 'message', 'Message should be at least 10 characters.'); hasError = true; }
+
+      if (hasError) return;
 
       fields.forEach(f => f.classList.add('field-valid'));
       msg.textContent = "Thank you! Your message has been sent — we'll get back to you shortly.";
@@ -534,6 +547,20 @@ document.addEventListener('DOMContentLoaded', () => {
   function clearFieldErrors(form, fieldNames) {
     fieldNames.forEach(name => setFieldError(form, name, ''));
   }
+
+  /* Password show/hide toggle (login & signup) */
+  document.querySelectorAll('.password-toggle').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const input = btn.previousElementSibling;
+      if (!input) return;
+      const showing = input.type === 'text';
+      input.type = showing ? 'password' : 'text';
+      const icon = btn.querySelector('i');
+      icon.classList.toggle('fa-eye', showing);
+      icon.classList.toggle('fa-eye-slash', !showing);
+      btn.setAttribute('aria-label', showing ? 'Show password' : 'Hide password');
+    });
+  });
 
   /* ---------- Login page ---------- */
   const loginPageForm = document.getElementById('loginPageForm');

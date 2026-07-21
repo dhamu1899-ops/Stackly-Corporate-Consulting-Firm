@@ -55,11 +55,14 @@
 
       <form class="modal-form" id="loginPageForm" novalidate>
         <label>Email Address
-          <input type="email" name="email" placeholder="you@example.com" required>
+          <input type="email" name="email" placeholder="Enter your mail id" required>
         </label>
         <span class="field-error" data-error-for="email"></span>
         <label>Password
-          <input type="password" name="password" placeholder="••••••••" required minlength="6">
+          <div class="password-field">
+            <input type="password" name="password" placeholder="Enter your password" required minlength="6">
+            <button type="button" class="password-toggle" aria-label="Show password"><i class="fa-solid fa-eye"></i></button>
+          </div>
         </label>
         <span class="field-error" data-error-for="password"></span>
         <div class="form-row-inline">
